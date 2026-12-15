@@ -1,0 +1,1 @@
+Passwortgeschützter Wohnungsplaner. Inhalte sind verschlüsselt. Erzeugt von Planer/online_veroeffentlichen.py.

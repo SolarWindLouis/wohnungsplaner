@@ -1,0 +1,51 @@
+{
+ "app": "wohnungsplaner-online",
+ "stand": "20261215103506",
+ "runden": 600000,
+ "salz": "dwyJ13sPE/1KoWzz3lEi0A==",
+ "pruef": "Pj4/g7E1F65jSMGgBfu+nq6UYyBXoxifJ77sxcTxWro=",
+ "dateien": [
+  {
+   "name": "Wohnungsplaner.html",
+   "datei": "d1.bin",
+   "iv": "L7sIMRYhTHGmrrGAFsGm+A==",
+   "groesse": 76880
+  },
+  {
+   "name": "scan-daten.js",
+   "datei": "d2.bin",
+   "iv": "i6rlIEhosu9mKzBB4aftaw==",
+   "groesse": 12160
+  },
+  {
+   "name": "scan-fotos.js",
+   "datei": "d3.bin",
+   "iv": "81gngv+GPJWEdV4fCwbTkQ==",
+   "groesse": 6806416
+  },
+  {
+   "name": "scan-raeume.js",
+   "datei": "d4.bin",
+   "iv": "+H/yDmDu8WnzxE4yDfAKyA==",
+   "groesse": 18224
+  },
+  {
+   "name": "scan-raeume-fotos.js",
+   "datei": "d5.bin",
+   "iv": "FQMiHeQ5ya6W9TvGexKFPA==",
+   "groesse": 16083648
+  },
+  {
+   "name": "ist-zustand.js",
+   "datei": "d6.bin",
+   "iv": "nZRUw9UvGNa7tpLlYMnN7g==",
+   "groesse": 4208
+  },
+  {
+   "name": "moebel-korrekturen.js",
+   "datei": "d7.bin",
+   "iv": "Nne8IS35xHW44bGTAMKcDQ==",
+   "groesse": 11456
+  }
+ ]
+}
